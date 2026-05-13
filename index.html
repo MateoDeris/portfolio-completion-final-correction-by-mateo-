@@ -746,7 +746,7 @@
                     <div class="skill-pill"><img src="img/excel.svg.png" alt="Excel"><span>Excel</span></div>
                     <div class="skill-pill"><img src="img/sql.webp" alt="SQL"><span>SQL</span></div>
                     <div class="skill-pill"><img src="img/java.png" alt="Java"><span>Java</span></div>
-                    <div class="skill-pill"><img src="img/jmeter.jpg" alt="JMeter"><span>JMeter</span></div>
+                    <div class="skill-pill"><img src="img/Jmeter.jpg" alt="JMeter"><span>JMeter</span></div>
                     <div class="skill-pill"><img src="img/postman.webp" alt="Postman"><span>Postman</span></div>
                     <div class="skill-pill"><img src="img/teamviewer.webp" alt="TeamViewer"><span>TeamViewer</span></div>
                     <div class="skill-pill"><span style="font-size:2rem">🗄️</span><span>MariaDB</span></div>
@@ -775,114 +775,292 @@
 
 
 
+<!-- PROYECTOS -------------------------Tocar cards para ver las imagenes correspondientes en cada proyecto-->
 
 <!-- PROYECTOS -->
 <section id="proyectos" class="proyectos">
 
-    <style>
-        .proy-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr); /* 4 columnas fijas */
-            gap: 20px;
-        }
+<style>
+.proy-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
 
-        /* TABLET */
-        @media (max-width: 1024px) {
-            .proy-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
+@media (max-width: 1024px) {
+    .proy-grid { grid-template-columns: repeat(2, 1fr); }
+}
 
-        /* MOBILE */
-        @media (max-width: 600px) {
-            .proy-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+@media (max-width: 600px) {
+    .proy-grid { grid-template-columns: 1fr; }
+}
 
-    <div style="max-width:1200px;margin:0 auto;">
-        <span class="sec-label reveal">// proyectos</span>
-        <h2 class="sec-title reveal">Proyectos <span>& Experiencia</span></h2>
-        <div class="sec-line reveal"></div>
-        <div class="proy-grid">
+/* 🔥 PERFOMANCE CLAVE */
+.proy-card {
+    content-visibility: auto;
+    contain-intrinsic-size: 420px;
+}
 
-            <!-- ACONPY — Activo -->
-            <div class="proy-card reveal">
-                <div class="proy-top"><div class="proy-logo-icon">🏢</div><div class="badge-status active"><span class="dot2"></span> Activo</div></div>
-                <h3>Aconpy</h3><div class="proy-period">ENE 2026 · PRESENTE · REMOTO</div>
-                <p class="proy-desc">Analista QA en Aconpy. Diseño y ejecución de casos de prueba, reporte y seguimiento de incidencias en JIRA, pruebas de API con Postman, testing mobile con BlueStacks en Android/iOS, documentación de resultados y reportes semanales.</p>
-                <div class="proy-tests"><div class="test-chip">Pruebas funcionales</div><div class="test-chip">Pruebas de regresión</div><div class="test-chip">Pruebas API</div><div class="test-chip">Mobile Testing</div><div class="test-chip">End-to-end</div><div class="test-chip">Gestión de incidencias</div></div>
-                <div class="proy-tags"><span class="tag-chip">JIRA</span><span class="tag-chip">Postman</span><span class="tag-chip">BlueStacks</span><span class="tag-chip">Trello</span><span class="tag-chip">Planner</span></div>
+/* logos */
+.proy-logo-img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: #fff;
+    padding: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    display: block;
+}
+
+/* animación optimizada */
+#proyectos .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.35s ease-out, transform 0.35s ease-out;
+    will-change: opacity, transform;
+}
+
+#proyectos .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
+
+<div style="max-width:1200px;margin:0 auto;">
+    <span class="sec-label">// proyectos</span>
+    <h2 class="sec-title">Proyectos <span>& Experiencia</span></h2>
+    <div class="sec-line"></div>
+
+    <div class="proy-grid">
+
+        <!-- ACONPY -->
+        <div class="proy-card reveal">
+            <div class="proy-top">
+                <img src="img/aconpy.jpeg" class="proy-logo-img" loading="lazy" decoding="async">
+                <div class="badge-status active"><span class="dot2"></span> Activo</div>
             </div>
-
-            <!-- LEGAJOX -->
-            <div class="proy-card reveal" style="transition-delay:.05s">
-                <div class="proy-top"><div class="proy-logo-icon">📄</div><div class="badge-status done">✓ Realizado</div></div>
-                <h3>LegajoX</h3><div class="proy-period">Plataforma de legajos digitales</div>
-                <p class="proy-desc">Testing integral de plataforma de legajos digitales. Validación de flujos de carga, consulta y actualización de documentación. Pruebas funcionales, de integración y validación de datos en entornos Windows, iOS y Android.</p>
-                <div class="proy-tests"><div class="test-chip">Pruebas funcionales</div><div class="test-chip">Pruebas de regresión</div><div class="test-chip">Integración</div><div class="test-chip">End-to-end</div><div class="test-chip">UAT</div><div class="test-chip">Validación de datos</div></div>
-                <div class="proy-tags"><span class="tag-chip">JIRA</span><span class="tag-chip">SQL</span><span class="tag-chip">phpMyAdmin</span><span class="tag-chip">Windows</span></div>
+            <h3>Aconpy</h3>
+            <div class="proy-period">ENE 2026 · PRESENTE · REMOTO</div>
+            <p class="proy-desc">
+                Analista QA en Aconpy. Diseño y ejecución de casos de prueba, reporte y seguimiento de incidencias en JIRA,
+                pruebas de API con Postman, testing mobile con BlueStacks en Android/iOS,
+                documentación de resultados y reportes semanales.
+            </p>
+            <div class="proy-tests">
+                <div class="test-chip">Pruebas funcionales</div>
+                <div class="test-chip">Pruebas de regresión</div>
+                <div class="test-chip">Pruebas API</div>
+                <div class="test-chip">Mobile Testing</div>
+                <div class="test-chip">End-to-end</div>
+                <div class="test-chip">Gestión de incidencias</div>
             </div>
-
-            <!-- PLATAFORMA DE ANÁLISIS DE DATOS -->
-            <div class="proy-card reveal" style="transition-delay:.1s">
-                <div class="proy-top"><div class="proy-logo-icon">📈</div><div class="badge-status done">✓ Realizado</div></div>
-                <h3>Plataforma de Análisis de Datos</h3><div class="proy-period">Dashboard & Reporting</div>
-                <p class="proy-desc">Testing de plataforma de análisis y visualización de datos. Validación de dashboards, reportes dinámicos, integridad de datos y pruebas de API. Verificación de consistencia en bases de datos con SQL y phpMyAdmin (Plataforma privada de uso interno).</p>
-                <div class="proy-tests"><div class="test-chip">Pruebas funcionales</div><div class="test-chip">Pruebas API</div><div class="test-chip">Validación de datos</div><div class="test-chip">Pruebas de regresión</div><div class="test-chip">End-to-end</div><div class="test-chip">UAT</div></div>
-                <div class="proy-tags"><span class="tag-chip">SQL</span><span class="tag-chip">phpMyAdmin</span><span class="tag-chip">Postman</span><span class="tag-chip">JIRA</span></div>
+            <div class="proy-tags">
+                <span class="tag-chip">JIRA</span>
+                <span class="tag-chip">Postman</span>
+                <span class="tag-chip">BlueStacks</span>
+                <span class="tag-chip">Trello</span>
+                <span class="tag-chip">Planner</span>
             </div>
-
-            <!-- SIGECI BA -->
-            <div class="proy-card reveal" style="transition-delay:.15s">
-                <div class="proy-top"><div class="proy-logo-icon">🏛️</div><div class="badge-status done">✓ Realizado</div></div>
-                <h3>Sigeci BA</h3><div class="proy-period">Gobierno Digital · Buenos Aires</div>
-                <p class="proy-desc">Analista QA en proyecto de gobierno digital. Pruebas en aplicaciones móviles Android/iOS, validación con BlueStacks, pruebas de usabilidad UX/UI y validación de interfaces de hardware.</p>
-                <div class="proy-tests"><div class="test-chip">Pruebas funcionales</div><div class="test-chip">Pruebas de regresión</div><div class="test-chip">End-to-end</div><div class="test-chip">UAT</div><div class="test-chip">Validación de datos</div><div class="test-chip">Usabilidad</div></div>
-                <div class="proy-tags"><span class="tag-chip">JIRA</span><span class="tag-chip">Excel</span><span class="tag-chip">Postman</span></div>
-            </div>
-
-            <!-- INSCRIPCIONES BA -->
-            <div class="proy-card reveal" style="transition-delay:.2s">
-                <div class="proy-top"><div class="proy-logo-icon">📝</div><div class="badge-status done">✓ Realizado</div></div>
-                <h3>Inscripciones BA</h3><div class="proy-period">Plataforma · Buenos Aires</div>
-                <p class="proy-desc">Pruebas funcionales y de integración en la plataforma de inscripciones del gobierno de Buenos Aires. Validación cross-platform en Windows, iOS y Android.</p>
-                <div class="proy-tests"><div class="test-chip">Pruebas funcionales</div><div class="test-chip">Pruebas de regresión</div><div class="test-chip">Integración</div><div class="test-chip">End-to-end</div><div class="test-chip">UAT</div><div class="test-chip">Pruebas API</div><div class="test-chip">Validación datos</div><div class="test-chip">Usabilidad</div></div>
-                <div class="proy-tags"><span class="tag-chip">Windows</span><span class="tag-chip">iOS</span><span class="tag-chip">Android</span></div>
-            </div>
-
-            <!-- BA COLABORATIVA -->
-            <div class="proy-card reveal" style="transition-delay:.25s">
-                <div class="proy-top"><div class="proy-logo-icon">🤝</div><div class="badge-status done">✓ Realizado</div></div>
-                <h3>BA Colaborativa</h3><div class="proy-period">Portal ciudadano · Buenos Aires</div>
-                <p class="proy-desc">Testing integral del portal colaborativo de Buenos Aires. Validación de flujos de prestaciones y servicios ciudadanos en múltiples plataformas.</p>
-                <div class="proy-tests"><div class="test-chip">Pruebas funcionales</div><div class="test-chip">Pruebas de regresión</div><div class="test-chip">Integración</div><div class="test-chip">End-to-end</div><div class="test-chip">UAT</div><div class="test-chip">Pruebas API</div><div class="test-chip">Validación datos</div><div class="test-chip">Usabilidad</div></div>
-                <div class="proy-tags"><span class="tag-chip">Windows</span><span class="tag-chip">iOS</span><span class="tag-chip">Android</span><span class="tag-chip">Jira</span></div>
-            </div>
-
-            <!-- SERVICIOS BA -->
-            <div class="proy-card reveal" style="transition-delay:.3s">
-                <div class="proy-top"><div class="proy-logo-icon">⚙️</div><div class="badge-status done">✓ Realizado</div></div>
-                <h3>Servicios BA</h3><div class="proy-period">Portal de servicios · Buenos Aires</div>
-                <p class="proy-desc">Testing del módulo de servicios ciudadanos. Validación de flujos completos, integración con APIs y pruebas de usabilidad en todos los sistemas operativos.</p>
-                <div class="proy-tests"><div class="test-chip">Pruebas funcionales</div><div class="test-chip">Pruebas de regresión</div><div class="test-chip">Integración</div><div class="test-chip">End-to-end</div><div class="test-chip">UAT</div><div class="test-chip">Validación datos</div><div class="test-chip">Usabilidad</div></div>
-                <div class="proy-tags"><span class="tag-chip">Windows</span><span class="tag-chip">iOS</span><span class="tag-chip">Android</span><span class="tag-chip">Jira</span></div>
-            </div>
-
-            <!-- BA X -->
-            <div class="proy-card reveal" style="transition-delay:.35s">
-                <div class="proy-top"><div class="proy-logo-icon">🤖</div><div class="badge-status done">✓ Realizado</div></div>
-                <h3>BA X</h3><div class="proy-period">IA & Microservicios · Buenos Aires</div>
-                <p class="proy-desc">Diseño e implementación de estrategias de testing funcionales y de rendimiento para sistemas basados en Microservicios e Inteligencia Artificial.</p>
-                <div class="proy-tests"><div class="test-chip">Pruebas funcionales</div><div class="test-chip">Pruebas API</div><div class="test-chip">Rendimiento & Carga</div><div class="test-chip">Validación datos</div></div>
-                <div class="proy-tags"><span class="tag-chip">Postman</span><span class="tag-chip">Jira</span><span class="tag-chip">SQL</span></div>
-            </div>
-
         </div>
+
+        <!-- LEGAJOX (ACTIVO) -->
+        <div class="proy-card reveal">
+            <div class="proy-top">
+                <img src="img/legajox.jpeg" class="proy-logo-img" loading="lazy" decoding="async">
+                <div class="badge-status active"><span class="dot2"></span> Activo</div>
+            </div>
+            <h3>LegajoX</h3>
+            <div class="proy-period">Plataforma de legajos digitales</div>
+            <p class="proy-desc">
+                Testing integral de plataforma de legajos digitales. Validación de flujos de carga,
+                consulta y actualización de documentación. Pruebas funcionales, de integración
+                y validación de datos en entornos Windows, iOS y Android.
+            </p>
+            <div class="proy-tests">
+                <div class="test-chip">Pruebas funcionales</div>
+                <div class="test-chip">Pruebas de regresión</div>
+                <div class="test-chip">Integración</div>
+                <div class="test-chip">End-to-end</div>
+                <div class="test-chip">UAT</div>
+                <div class="test-chip">Validación de datos</div>
+            </div>
+            <div class="proy-tags">
+                <span class="tag-chip">JIRA</span>
+                <span class="tag-chip">SQL</span>
+                <span class="tag-chip">phpMyAdmin</span>
+                <span class="tag-chip">Windows</span>
+            </div>
+        </div>
+
+        <!-- DATA -->
+        <div class="proy-card reveal">
+            <div class="proy-top">
+                <img src="img/ba-colaborativa.jpeg" class="proy-logo-img" loading="lazy" decoding="async">
+                <div class="badge-status done">✓ Realizado</div>
+            </div>
+            <h3>Plataforma de Análisis de Datos</h3>
+            <div class="proy-period">Dashboard & Reporting</div>
+            <p class="proy-desc">
+                Testing de plataforma de análisis y visualización de datos. Validación de dashboards,
+                reportes dinámicos, integridad de datos y pruebas de API.
+            </p>
+            <div class="proy-tests">
+                <div class="test-chip">Pruebas funcionales</div>
+                <div class="test-chip">Pruebas API</div>
+                <div class="test-chip">Validación de datos</div>
+                <div class="test-chip">Pruebas de regresión</div>
+                <div class="test-chip">End-to-end</div>
+                <div class="test-chip">UAT</div>
+            </div>
+            <div class="proy-tags">
+                <span class="tag-chip">SQL</span>
+                <span class="tag-chip">phpMyAdmin</span>
+                <span class="tag-chip">Postman</span>
+                <span class="tag-chip">JIRA</span>
+            </div>
+        </div>
+
+        <!-- SIGECI -->
+        <div class="proy-card reveal">
+            <div class="proy-top">
+                <img src="img/sigeci.jpeg" class="proy-logo-img" loading="lazy" decoding="async">
+                <div class="badge-status done">✓ Realizado</div>
+            </div>
+            <h3>Sigeci BA</h3>
+            <div class="proy-period">Gobierno Digital · Buenos Aires</div>
+            <p class="proy-desc">
+                Pruebas en aplicaciones móviles Android/iOS, validación con BlueStacks,
+                UX/UI y validación de interfaces de hardware.
+            </p>
+            <div class="proy-tests">
+                <div class="test-chip">Pruebas funcionales</div>
+                <div class="test-chip">Pruebas de regresión</div>
+                <div class="test-chip">End-to-end</div>
+                <div class="test-chip">UAT</div>
+                <div class="test-chip">Validación de datos</div>
+                <div class="test-chip">Usabilidad</div>
+            </div>
+            <div class="proy-tags">
+                <span class="tag-chip">JIRA</span>
+                <span class="tag-chip">Excel</span>
+                <span class="tag-chip">Postman</span>
+            </div>
+        </div>
+
+        <!-- INSCRIPCIONES -->
+        <div class="proy-card reveal">
+            <div class="proy-top">
+                <img src="img/inscripciones.jpeg" class="proy-logo-img" loading="lazy" decoding="async">
+                <div class="badge-status done">✓ Realizado</div>
+            </div>
+            <h3>Inscripciones BA</h3>
+            <div class="proy-period">Plataforma · Buenos Aires</div>
+            <p class="proy-desc">
+                Pruebas funcionales e integración en plataforma de inscripciones.
+            </p>
+            <div class="proy-tests">
+                <div class="test-chip">Pruebas funcionales</div>
+                <div class="test-chip">Pruebas de regresión</div>
+                <div class="test-chip">Integración</div>
+                <div class="test-chip">End-to-end</div>
+                <div class="test-chip">UAT</div>
+                <div class="test-chip">Pruebas API</div>
+            </div>
+            <div class="proy-tags">
+                <span class="tag-chip">Windows</span>
+                <span class="tag-chip">iOS</span>
+                <span class="tag-chip">Android</span>
+            </div>
+        </div>
+
+        <!-- BA COLAB -->
+        <div class="proy-card reveal">
+            <div class="proy-top">
+                <img src="img/ba-colaborativa.jpeg" class="proy-logo-img" loading="lazy" decoding="async">
+                <div class="badge-status done">✓ Realizado</div>
+            </div>
+            <h3>BA Colaborativa</h3>
+            <div class="proy-period">Portal ciudadano</div>
+            <p class="proy-desc">
+                Testing integral del portal colaborativo.
+            </p>
+            <div class="proy-tests">
+                <div class="test-chip">Funcional</div>
+                <div class="test-chip">Regresión</div>
+                <div class="test-chip">Integración</div>
+                <div class="test-chip">UAT</div>
+            </div>
+            <div class="proy-tags">
+                <span class="tag-chip">Windows</span>
+                <span class="tag-chip">Android</span>
+                <span class="tag-chip">Jira</span>
+            </div>
+        </div>
+
+        <!-- SERVICIOS -->
+        <div class="proy-card reveal">
+            <div class="proy-top">
+                <img src="img/serviciosBA.jpeg" class="proy-logo-img" loading="lazy" decoding="async">
+                <div class="badge-status done">✓ Realizado</div>
+            </div>
+            <h3>Servicios BA</h3>
+            <div class="proy-period">Portal</div>
+            <p class="proy-desc">
+                Testing de flujos completos y APIs.
+            </p>
+            <div class="proy-tags">
+                <span class="tag-chip">Windows</span>
+                <span class="tag-chip">iOS</span>
+                <span class="tag-chip">Android</span>
+            </div>
+        </div>
+
+        <!-- BAX -->
+        <div class="proy-card reveal">
+            <div class="proy-top">
+                <img src="img/bax.jpeg" class="proy-logo-img" loading="lazy" decoding="async">
+                <div class="badge-status done">✓ Realizado</div>
+            </div>
+            <h3>BA X</h3>
+            <div class="proy-period">IA & Microservicios</div>
+            <p class="proy-desc">
+                Testing funcional, APIs y rendimiento.
+            </p>
+            <div class="proy-tags">
+                <span class="tag-chip">Postman</span>
+                <span class="tag-chip">Jira</span>
+                <span class="tag-chip">SQL</span>
+            </div>
+        </div>
+
     </div>
+</div>
+
+<script>
+(function () {
+    const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                obs.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('#proyectos .reveal')
+        .forEach(el => observer.observe(el));
+})();
+</script>
+
 </section>
 
+
+
+
+
+
+<!-- Fin de esta seccion .   . . . .-->
 
 
 
